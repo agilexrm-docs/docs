@@ -1,7 +1,6 @@
 # AgileXRM System Requirements
 
 **[Home](/) --> AgileXRM System Requirements**
-[//]: <> (This is a comment.)
 ---
 
 ## Introduction
